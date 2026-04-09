@@ -53,7 +53,7 @@ GIFTS: Dict[str, Dict] = {
 }
 
 # цена одной звезды в долларах
-STAR_PRICE_USD = 0.006
+STAR_PRICE_USD = 0.017
 
 # ─────────────────── STATES ───────────────────
 class OrderFSM(StatesGroup):
